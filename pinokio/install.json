@@ -1,0 +1,1 @@
+{"run":[{"method":"shell.run","params":{"message":["pip install -r requirements.txt","pip install openpyxl"],"venv":"env"}},{"method":"notify","params":{"html":"Installed. Click <b>Start</b>, then pick your Google service-account JSON key and your Excel file of URLs (first column header must be <b>URL</b>)."}}]}
