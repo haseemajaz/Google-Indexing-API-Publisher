@@ -1,0 +1,1 @@
+{"run":[{"method":"shell.run","params":{"message":"python \"bulk indexing.py\"","venv":"env"}}]}
