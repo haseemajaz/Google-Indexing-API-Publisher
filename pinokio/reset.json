@@ -1,0 +1,1 @@
+{"run":[{"method":"shell.run","params":{"message":"rm -rf env"}},{"method":"notify","params":{"html":"Reset done. Click <b>Install</b> to set it up again."}}]}
